@@ -1,0 +1,102 @@
+[
+  {
+    "timestamp": "2025-09-25T19:50:10.148499",
+    "issue_number": "2024003",
+    "predicted_combinations": [
+      {
+        "strategy": "六维融合核心策略",
+        "red_balls": [
+          5,
+          11,
+          16,
+          22,
+          27,
+          30
+        ],
+        "blue_ball": 6
+      },
+      {
+        "strategy": "六维融合平衡策略",
+        "red_balls": [
+          2,
+          8,
+          14,
+          20,
+          26,
+          32
+        ],
+        "blue_ball": 13
+      }
+    ],
+    "weights_used": {
+      "red_weights": {
+        "miss_data": 0.25,
+        "wuxing": 0.2,
+        "big_small": 0.2,
+        "odd_even": 0.2,
+        "deep_learning": 0.15
+      },
+      "blue_weights": {
+        "miss_data": 0.5,
+        "distribution": 0.3,
+        "deep_learning": 0.2
+      }
+    },
+    "actual_result": {
+      "red_balls": [
+        5,
+        16,
+        22,
+        24,
+        27,
+        31
+      ],
+      "blue_ball": 6,
+      "date": "2025-09-25T19:50:10.148980"
+    },
+    "accuracy_scores": {
+      "best_red_match": 4,
+      "best_blue_match": 1,
+      "best_total_score": 60,
+      "combination_scores": [
+        {
+          "combination_index": 0,
+          "strategy": "六维融合核心策略",
+          "red_hits": 4,
+          "blue_hit": 1,
+          "total_score": 60,
+          "predicted_red": [
+            5,
+            11,
+            16,
+            22,
+            27,
+            30
+          ],
+          "predicted_blue": 6
+        },
+        {
+          "combination_index": 1,
+          "strategy": "六维融合平衡策略",
+          "red_hits": 0,
+          "blue_hit": 0,
+          "total_score": 0,
+          "predicted_red": [
+            2,
+            8,
+            14,
+            20,
+            26,
+            32
+          ],
+          "predicted_blue": 13
+        }
+      ],
+      "red_hit_distribution": {
+        "4": 1,
+        "0": 1
+      },
+      "blue_hit_rate": 0.5
+    }
+  }
+]

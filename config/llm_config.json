@@ -1,0 +1,29 @@
+{
+  "llm_settings": {
+    "default_model": "llama3",
+    "available_models": [
+      "llama3",
+      "mistral",
+      "gemma",
+      "phi3"
+    ],
+    "api_endpoint": "http://localhost:11434/api",
+    "timeout": 60,
+    "max_tokens": 2000
+  },
+  "analysis_prompts": {
+    "trend_analysis": "请分析双色球开奖趋势，包括宏观和微观层面",
+    "risk_assessment": "请评估当前推荐号码的潜在风险",
+    "optimization_suggestions": "请提供策略优化建议"
+  },
+  "system_prompts": {
+    "data_analyst": "你是一位专业的彩票数据分析专家，擅长双色球号码分析和预测。请基于统计学原理和历史数据分析，提供客观、专业的建议。避免任何形式的'必中'承诺，强调概率和风险控制。",
+    "review_expert": "你是一位专业的数据分析专家，擅长模型评估和优化。请基于实际结果与预测的对比，提供客观的复盘分析。重点关注模型的准确性和改进方向。",
+    "optimization_consultant": "你是一位专业的机器学习专家，擅长模型优化和策略迭代。请基于历史复盘数据，提供具体可行的优化建议。重点关注如何提升预测准确性和稳定性。"
+  },
+  "review_settings": {
+    "review_history_limit": 50,
+    "auto_save_enabled": true,
+    "save_directory": "data/reviews"
+  }
+}
